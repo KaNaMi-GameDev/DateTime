@@ -1,4 +1,4 @@
-@icon("res://modules/DateTime/resources/icons/date_time.svg")
+@icon("../resources/icons/date_time.svg")
 class_name DateTime extends Resource
 
 #region Enums
